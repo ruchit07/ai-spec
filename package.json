@@ -1,0 +1,59 @@
+{
+  "name": "@ruchit07/ai-spec",
+  "version": "1.0.0",
+  "description": "Scaffold a production-grade AI feature spec before you write a line of code — spec, eval criteria, golden test cases, and an ADR starter",
+  "type": "module",
+  "bin": {
+    "ai-spec": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "spec",
+    "rag",
+    "evals",
+    "cli",
+    "scaffold",
+    "spec-driven-development",
+    "ai-engineering"
+  ],
+  "author": "Ruchit Suthar <https://ruchitsuthar.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/ruchit07/ai-spec",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ruchit07/ai-spec.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ruchit07/ai-spec/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "prompts": "^2.4.2",
+    "picocolors": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.5.0",
+    "tsx": "^4.19.0",
+    "vitest": "^2.0.0"
+  }
+}
